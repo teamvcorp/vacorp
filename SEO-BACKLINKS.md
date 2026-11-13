@@ -21,7 +21,7 @@ descriptive links across the network raise the whole ecosystem's search authorit
 | Edynsgate        | https://edynsgate.com        | Housing           |
 | Homeschool+      | https://homeschool-plus.com  | Education         |
 | RallyUp          | https://rallyup.us           | Healthcare        |
-| The Good Deed    | https://thegooddeed.net      | Youth Leadership  |
+| Yotae            | https://yotae.life           | Family Coaching   |
 | Spirit of Santa  | https://spiritofsanta.com    | Positive Behavior |
 | Grantify         | https://www.getgrantify.com  | Grants & Funding  |
 
@@ -59,7 +59,7 @@ Next.js / React version:
   <a href="https://edynsgate.com">Edynsgate — Housing</a>
   <a href="https://homeschool-plus.com">Homeschool+ — Education</a>
   <a href="https://rallyup.us">RallyUp — Healthcare</a>
-  <a href="https://thegooddeed.net">The Good Deed — Youth Leadership</a>
+  <a href="https://yotae.life">Yotae — Family Coaching</a>
   <a href="https://spiritofsanta.com">Spirit of Santa — Positive Behavior</a>
   <a href="https://www.getgrantify.com">Grantify — Grants &amp; Funding</a>
 </nav>
@@ -87,7 +87,7 @@ stay the same everywhere so search engines see one connected network.
     "https://www.thevacorp.com",
     "https://homeschool-plus.com",
     "https://rallyup.us",
-    "https://thegooddeed.net",
+    "https://yotae.life",
     "https://spiritofsanta.com",
     "https://www.getgrantify.com"
   ]
@@ -112,7 +112,7 @@ const orgJsonLd = {
     "https://www.thevacorp.com",
     "https://homeschool-plus.com",
     "https://rallyup.us",
-    "https://thegooddeed.net",
+    "https://yotae.life",
     "https://spiritofsanta.com",
     "https://www.getgrantify.com",
   ].filter((u) => u !== "https://edynsgate.com"), // drop self

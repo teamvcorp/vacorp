@@ -35,13 +35,15 @@ const initiatives = [
 
 const youthPrograms = [
   {
-    tag: "Youth Leadership",
-    title: "Build a Living Résumé",
-    body: "Starting young, students document real skills, service projects, and community endorsements in a résumé that grows with every good action — turning everyday character into lifelong opportunity.",
-    accent: "from-amber-500/20 to-amber-500/0",
-    dot: "bg-amber-400",
-    href: "https://thegooddeed.net",
-    program: "The Good Deed",
+    // Replaced The Good Deed (2026-11-12). Teal accent keeps every card's
+    // color distinct. Copy paraphrases yotae.life — don't overclaim.
+    tag: "Family Coaching",
+    title: "Calm Meets Confidence",
+    body: "Yotae balances the calm of yoga with the confidence of taekwondo, then turns both into coaching the whole family can use every day — so kids grow focused and self-assured alongside the people raising them.",
+    accent: "from-teal-500/20 to-teal-500/0",
+    dot: "bg-teal-400",
+    href: "https://yotae.life",
+    program: "Yotae",
   },
   {
     tag: "Positive Behavior",

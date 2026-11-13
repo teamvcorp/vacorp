@@ -16,13 +16,16 @@ export const CONTACT_EMAIL = "teamvcorp@thevacorp.com";
 // Sister programs in the VA Corp network. Surfaced as subOrganizations +
 // sameAs in structured data, and as dofollow cross-links in the footer for SEO.
 // This is the parent hub, so VA Corp itself is intentionally NOT listed here.
-// Keep in sync with SEO-BACKLINKS.md. Bare-domain URLs except Edynsgate (www.).
+// Keep in sync with SEO-BACKLINKS.md here AND with the program sites' own lists
+// (edynsgate: lib/sister-programs.ts + SISTER-APPS.md). Bare-domain URLs except
+// Edynsgate and Grantify (www.).
+// 2026-11-12: Yotae replaced The Good Deed; Black Belt Parenting removed
+// (app.fyht4.com returns 404) — matching edynsgate commit 953e9e5.
 export const PROGRAMS = [
   { name: "Edynsgate", url: "https://www.edynsgate.com", focus: "Housing" },
   { name: "Homeschool+", url: "https://homeschool-plus.com", focus: "Education" },
   { name: "RallyUp", url: "https://rallyup.us", focus: "Healthcare & debt relief" },
-  { name: "The Good Deed", url: "https://thegooddeed.net", focus: "Youth Leadership" },
+  { name: "Yotae", url: "https://yotae.life", focus: "Family Coaching" },
   { name: "Spirit of Santa", url: "https://spiritofsanta.com", focus: "Positive Behavior" },
-  { name: "Black Belt Parenting", url: "https://app.fyht4.com", focus: "Parenting" },
   { name: "Grantify", url: "https://www.getgrantify.com", focus: "Grants & Funding" },
 ];
