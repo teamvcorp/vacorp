@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+// App Router entry point per the @vercel/analytics v2 package exports
+// ("./next") and Vercel's quickstart — not "/react", which is for plain React.
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import {
   SITE_URL,
@@ -129,6 +132,13 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        {/* Vercel Web Analytics: page views (including the UTM-tagged landing
+            URL) for the year-end campaign. No third-party cookies — Vercel
+            identifies visitors by a hash of the request that it discards
+            after 24 hours, so no consent banner is needed.
+            Sends nothing in `next dev`; only collects on Vercel deployments
+            after Analytics is enabled in the dashboard. */}
+        <Analytics />
       </body>
     </html>
   );

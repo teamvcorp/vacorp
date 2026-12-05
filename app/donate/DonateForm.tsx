@@ -1,6 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/site";
+import { readUtmFromSearch } from "@/lib/donationAttribution";
 
 type Preset = { amount: number; impact: string };
 
@@ -43,6 +45,20 @@ export default function DonateForm() {
     }
     setLoading(true);
     try {
+      // Campaign tags (utm_source, utm_medium, utm_campaign, utm_content) from
+      // the landing URL, e.g. /donate?utm_source=email&utm_campaign=ye26.
+      //
+      // Why read window.location here instead of useSearchParams() or the
+      // server page's searchParams: we only need the tags at the moment of
+      // giving. useSearchParams() would force a <Suspense> boundary on this
+      // statically-built page (the form would ship as a fallback in the HTML
+      // and appear only after JS loads), and reading searchParams on the server
+      // would make /donate render on every request. Reading the URL inside the
+      // click handler keeps the page fully static and the form instantly usable.
+      //
+      // Sent raw on purpose — the server validates every value (sanitizeUtm).
+      const utm = readUtmFromSearch(window.location.search);
+
       const res = await fetch("/api/donate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -51,11 +67,14 @@ export default function DonateForm() {
           recurring,
           name: name || undefined,
           email: email || undefined,
+          utm,
         }),
       });
       const json = await res.json();
       if (!res.ok || !json.url) {
-        throw new Error(json.error || "Could not start checkout.");
+        throw new Error(
+          json.error || "Could not start checkout. Please try again."
+        );
       }
       // Hand off to Stripe's secure hosted Checkout.
       window.location.href = json.url;
@@ -183,6 +202,22 @@ export default function DonateForm() {
 
       <p className="mt-4 text-center text-xs text-slate-500">
         🔒 Secure payment via Stripe. You can cancel a monthly gift anytime.
+      </p>
+
+      {/* Major-gift / non-card path. The card form tops out at the server's
+          MAX_DOLLARS fraud guard, and stock or DAF gifts can't go through
+          Checkout at all, so point those donors to a person. Address comes
+          from lib/site.ts (single source). */}
+      <p className="mt-2 text-center text-xs text-slate-400">
+        Giving $10,000 or more, or giving stock or from a donor-advised fund?
+        Email{" "}
+        <a
+          href={`mailto:${CONTACT_EMAIL}`}
+          className="font-semibold text-emerald-300 underline-offset-4 hover:underline"
+        >
+          {CONTACT_EMAIL}
+        </a>
+        .
       </p>
     </div>
   );
