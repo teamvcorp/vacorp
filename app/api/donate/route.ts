@@ -119,7 +119,7 @@ export async function POST(request: Request) {
                 ? "Monthly donation to VA Corp"
                 : "Donation to VA Corp",
               description:
-                "Supporting equality & sustainability in housing, education, and healthcare.",
+                "Supporting equality & sustainability in housing, education, and debt relief.",
             },
             ...(recurring
               ? { recurring: { interval: "month" as const } }

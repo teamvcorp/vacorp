@@ -9,7 +9,7 @@ type Preset = { amount: number; impact: string };
 const PRESETS: Preset[] = [
   { amount: 25, impact: "Supplies a learner with hands-on course materials." },
   { amount: 50, impact: "Funds a week of after-school education for a child." },
-  { amount: 100, impact: "Helps stock a community health & wellness kit." },
+  { amount: 100, impact: "Supports tools that help families pay down debt." },
   { amount: 250, impact: "Backs sustainable repairs for an affordable home." },
   { amount: 500, impact: "Powers a local equality & opportunity workshop." },
   { amount: 1000, impact: "Seeds a new neighborhood living-systems project." },

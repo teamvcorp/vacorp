@@ -5,12 +5,12 @@ import DonateForm from "./DonateForm";
 export const metadata = {
   title: "Donate",
   description:
-    "Fund equality and sustainability in housing, education, and healthcare. Your gift powers living-systems initiatives that regenerate communities.",
+    "Fund equality and sustainability in housing, education, and debt relief. Your gift powers living-systems initiatives that regenerate communities.",
   alternates: { canonical: "/donate" },
   openGraph: {
     title: "Donate · VA Corp",
     description:
-      "Your gift powers living-systems initiatives across housing, education, and healthcare.",
+      "Your gift powers living-systems initiatives across housing, education, and debt relief.",
     url: "/donate",
     type: "website",
   },
@@ -49,7 +49,7 @@ export default function DonatePage() {
               </h1>
               <p className="mt-6 max-w-md text-lg text-slate-300">
                 A donation to VA Corp doesn&apos;t disappear into one program —
-                it feeds a living system where housing, education, and healthcare
+                it feeds a living system where housing, education, and debt relief
                 reinforce one another. Plant a seed; watch a community
                 regenerate.
               </p>
@@ -98,11 +98,11 @@ export default function DonatePage() {
             </div>
             <div className="rounded-3xl border border-white/10 bg-linear-to-b from-violet-500/10 to-transparent p-7">
               <h3 className="mb-2 text-lg font-bold text-white">
-                ❤️ Healthcare
+                💳 Debt Relief
               </h3>
               <p className="text-sm text-slate-400">
-                Whole-person care that closes access gaps and meets people where
-                they are.
+                Practical tools that help families pay down debt, one small step
+                at a time.
               </p>
             </div>
           </div>

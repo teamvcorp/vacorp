@@ -23,9 +23,11 @@ const initiatives = [
     program: "Homeschool+",
   },
   {
-    tag: "Healthcare",
-    title: "Care That Reaches Everyone",
-    body: "Whole-person health initiatives that close gaps in access. We build sustainable models of care that meet people where they are and grow with the communities they serve.",
+    // Was "Healthcare" until 2026-12-05 — VA Corp makes no healthcare claims.
+    // Copy paraphrases rallyup.us (round-ups toward debt); don't overclaim.
+    tag: "Debt Relief",
+    title: "Small Change, Lighter Debt",
+    body: "Everyday spending, put to work. RallyUp rounds up card purchases and puts the spare change toward paying down debt — small, steady steps that give families room to breathe.",
     accent: "from-violet-500/20 to-violet-500/0",
     dot: "bg-violet-400",
     href: "https://rallyup.us",
@@ -109,7 +111,7 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-slate-300 md:text-xl">
             VA Corp is a non-profit educational organization advancing equality
-            and sustainability across housing, education, and healthcare — by
+            and sustainability across housing, education, and debt relief — by
             building initiatives that grow and adapt like the living systems
             they serve.
           </p>
@@ -137,12 +139,12 @@ export default function Home() {
         </p>
         <h2 className="text-balance text-3xl font-bold leading-snug text-white md:text-4xl">
           We believe the systems that shape our lives — where we live, how we
-          learn, the care we receive — should work for{" "}
+          learn, the debt we carry — should work for{" "}
           <span className="text-emerald-400">everyone</span>.
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-400">
           So we build them differently. Treating housing, education, and
-          healthcare as interconnected living systems, VA Corp designs
+          debt relief as interconnected living systems, VA Corp designs
           initiatives that are equitable by design and sustainable by nature —
           so communities don&apos;t just survive, they regenerate.
         </p>
@@ -159,7 +161,7 @@ export default function Home() {
               Three initiatives, built as one system
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-slate-400">
-              Housing, education, and healthcare aren&apos;t separate problems —
+              Housing, education, and debt aren&apos;t separate problems —
               each one is designed to reinforce the other two, with equality and
               sustainability woven through all of them.
             </p>

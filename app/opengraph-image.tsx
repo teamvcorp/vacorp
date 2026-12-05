@@ -66,7 +66,7 @@ export default function OpenGraphImage() {
             color: "transparent",
           }}
         >
-          Equality &amp; sustainability in housing, education &amp; healthcare.
+          Equality &amp; sustainability in housing, education &amp; debt relief.
         </div>
 
         <div
@@ -106,7 +106,7 @@ export default function OpenGraphImage() {
               border: "1px solid rgba(255,255,255,0.15)",
             }}
           >
-            ❤️ Healthcare
+            💳 Debt Relief
           </div>
         </div>
       </div>

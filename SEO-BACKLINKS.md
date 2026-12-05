@@ -11,7 +11,7 @@ descriptive links across the network raise the whole ecosystem's search authorit
 
 - **VA Corp** — `https://www.thevacorp.com`
   Non-profit advancing equality & sustainability across housing, education, and
-  healthcare. This is the **parent organization**; every program is a
+  debt relief. This is the **parent organization**; every program is a
   `subOrganization` of it.
 
 ## The program sites (cross-link all of these)
@@ -20,7 +20,7 @@ descriptive links across the network raise the whole ecosystem's search authorit
 | ---------------- | ---------------------------- | ----------------- |
 | Edynsgate        | https://edynsgate.com        | Housing           |
 | Homeschool+      | https://homeschool-plus.com  | Education         |
-| RallyUp          | https://rallyup.us           | Healthcare        |
+| RallyUp          | https://rallyup.us           | Debt Relief       |
 | Yotae            | https://yotae.life           | Family Coaching   |
 | Spirit of Santa  | https://spiritofsanta.com    | Positive Behavior |
 | Grantify         | https://www.getgrantify.com  | Grants & Funding  |
@@ -41,7 +41,7 @@ Use descriptive anchor text (not "click here"). Keep it `dofollow` (no
 <!-- Footer -->
 <p>
   A <a href="https://www.thevacorp.com">VA Corp</a> program — advancing equality
-  &amp; sustainability in housing, education, and healthcare.
+  &amp; sustainability in housing, education, and debt relief.
 </p>
 ```
 
@@ -58,7 +58,7 @@ Next.js / React version:
   <a href="https://www.thevacorp.com">VA Corp</a>
   <a href="https://edynsgate.com">Edynsgate — Housing</a>
   <a href="https://homeschool-plus.com">Homeschool+ — Education</a>
-  <a href="https://rallyup.us">RallyUp — Healthcare</a>
+  <a href="https://rallyup.us">RallyUp — Debt Relief</a>
   <a href="https://yotae.life">Yotae — Family Coaching</a>
   <a href="https://spiritofsanta.com">Spirit of Santa — Positive Behavior</a>
   <a href="https://www.getgrantify.com">Grantify — Grants &amp; Funding</a>
@@ -129,7 +129,7 @@ const orgJsonLd = {
 
 ## Rules of thumb
 
-- **Descriptive anchor text** — use the program name + focus ("RallyUp — Healthcare"),
+- **Descriptive anchor text** — use the program name + focus ("RallyUp — Debt Relief"),
   never "click here." Vary the wording slightly across sites.
 - **Keep links `dofollow`** — do not add `rel="nofollow"` to internal-network links.
 - **Use absolute, canonical URLs** — always `https://www.thevacorp.com` (with `www`),
@@ -146,4 +146,4 @@ const orgJsonLd = {
 - Parent org name: **VA Corp**
 - Parent canonical URL: **https://www.thevacorp.com**
 - Parent contact: **teamvcorp@thevacorp.com**
-- Mission line: *Equality & sustainability in housing, education & healthcare.*
+- Mission line: *Equality & sustainability in housing, education & debt relief.*

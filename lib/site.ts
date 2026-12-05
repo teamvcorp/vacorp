@@ -6,10 +6,10 @@ export const SITE_URL = (
 export const SITE_NAME = "VA Corp";
 
 export const SITE_TAGLINE =
-  "Equality & Sustainability in Housing, Education & Healthcare";
+  "Equality & Sustainability in Housing, Education & Debt Relief";
 
 export const SITE_DESCRIPTION =
-  "VA Corp is a non-profit educational organization advancing equality and sustainability across housing, education, and healthcare — building living-systems initiatives that regenerate communities and grow future leaders.";
+  "VA Corp is a non-profit educational organization advancing equality and sustainability across housing, education, and debt relief — building living-systems initiatives that regenerate communities and grow future leaders.";
 
 export const CONTACT_EMAIL = "teamvcorp@thevacorp.com";
 
@@ -24,7 +24,7 @@ export const CONTACT_EMAIL = "teamvcorp@thevacorp.com";
 export const PROGRAMS = [
   { name: "Edynsgate", url: "https://www.edynsgate.com", focus: "Housing" },
   { name: "Homeschool+", url: "https://homeschool-plus.com", focus: "Education" },
-  { name: "RallyUp", url: "https://rallyup.us", focus: "Healthcare & debt relief" },
+  { name: "RallyUp", url: "https://rallyup.us", focus: "Debt Relief" },
   { name: "Yotae", url: "https://yotae.life", focus: "Family Coaching" },
   { name: "Spirit of Santa", url: "https://spiritofsanta.com", focus: "Positive Behavior" },
   { name: "Grantify", url: "https://www.getgrantify.com", focus: "Grants & Funding" },

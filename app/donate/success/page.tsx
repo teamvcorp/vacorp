@@ -75,7 +75,7 @@ export default async function DonateSuccessPage({
               <>Your donation is on its way to work.</>
             )}{" "}
             You just helped a living system grow stronger — across housing,
-            education, and healthcare.
+            education, and debt relief.
           </p>
           <p className="mt-3 text-sm text-slate-500">
             A receipt has been sent to your email.

@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_NAME} — ${SITE_TAGLINE}`,
     short_name: SITE_NAME,
     description:
-      "Non-profit advancing equality and sustainability in housing, education, and healthcare.",
+      "Non-profit advancing equality and sustainability in housing, education, and debt relief.",
     start_url: "/",
     display: "standalone",
     background_color: "#020617",

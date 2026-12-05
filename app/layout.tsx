@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "affordable housing",
     "sustainability",
     "equality",
-    "healthcare access",
+    "debt relief",
     "youth leadership",
     "community development",
     "living systems",
@@ -87,7 +87,7 @@ const organizationJsonLd = {
   knowsAbout: [
     "Affordable Housing",
     "Education",
-    "Healthcare Access",
+    "Debt Relief",
     "Sustainability",
     "Equality",
     "Youth Leadership",
