@@ -230,7 +230,9 @@ export default function DonateForm() {
           <span className="font-semibold text-slate-200">
             {MAILING_ADDRESS.payableTo}
           </span>{" "}
-          and send it to:
+          {/* Say it's our legal name so donors don't think they're writing a
+              check to some other organization. */}
+          (VA Corp&apos;s legal name) and send it to:
         </p>
         <address className="mt-1 not-italic text-slate-300">
           {MAILING_ADDRESS.payableTo}

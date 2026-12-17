@@ -13,11 +13,14 @@ export const SITE_DESCRIPTION =
 
 export const CONTACT_EMAIL = "teamvcorp@thevacorp.com";
 
+// Legal entity name ("VA" = Von Der Becke Academy). Checks must be made out to
+// this, since it's the name on the bank account they're deposited into.
+export const LEGAL_NAME = "Von Der Becke Academy Corp";
+
 // Where donors can mail a check (shown on /donate). Kept here so the address
-// lives in exactly one place. PAYABLE_TO must match the name on the bank
-// account checks are deposited into, or the bank may refuse them.
+// lives in exactly one place.
 export const MAILING_ADDRESS = {
-  payableTo: "VA Corp",
+  payableTo: LEGAL_NAME,
   street: "100 Village Cir Way #325",
   city: "Durham",
   region: "NC",
