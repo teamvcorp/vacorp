@@ -232,13 +232,17 @@ export default function Home() {
           <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-amber-400">
             Future Leaders
           </p>
+          {/* Broadened 2026-12-16: the section now covers kids (Spirit of
+              Santa), families (Yotae) and adults (Edynsgate, RallyUp), so it
+              no longer claims to be youth-only. The #leaders anchor is kept. */}
           <h2 className="text-3xl font-bold text-white md:text-4xl">
-            Building leaders from an early age
+            Building leaders at every stage of life
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-slate-400">
-            Lasting change needs people to carry it forward. Through innovative,
-            hands-on programs, we help young people grow into leaders — rewarding
-            character, service, and community engagement long before adulthood.
+            Lasting change needs people to carry it forward. Through hands-on
+            programs for kids, families, and adults, we reward character,
+            responsibility, and steady progress — so leadership grows at home,
+            at work, and in the community.
           </p>
         </div>
         {/* Four programs → a 2×2 grid on tablet/desktop (four across would
