@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { CONTACT_EMAIL, MAILING_ADDRESS } from "@/lib/site";
 import { readUtmFromSearch } from "@/lib/donationAttribution";
 
 type Preset = { amount: number; impact: string };
@@ -219,6 +219,28 @@ export default function DonateForm() {
         </a>
         .
       </p>
+
+      {/* Give-by-check path for donors who'd rather not pay online. Address
+          comes from lib/site.ts (single source). <address> marks it up as
+          contact info for browsers, screen readers and search engines;
+          not-italic overrides the browser's default italic styling. */}
+      <div className="mt-4 border-t border-white/10 pt-4 text-center text-xs text-slate-400">
+        <p>
+          Prefer to mail a check? Make it payable to{" "}
+          <span className="font-semibold text-slate-200">
+            {MAILING_ADDRESS.payableTo}
+          </span>{" "}
+          and send it to:
+        </p>
+        <address className="mt-1 not-italic text-slate-300">
+          {MAILING_ADDRESS.payableTo}
+          <br />
+          {MAILING_ADDRESS.street}
+          <br />
+          {MAILING_ADDRESS.city}, {MAILING_ADDRESS.region}{" "}
+          {MAILING_ADDRESS.postalCode}
+        </address>
+      </div>
     </div>
   );
 }

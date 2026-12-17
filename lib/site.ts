@@ -13,6 +13,17 @@ export const SITE_DESCRIPTION =
 
 export const CONTACT_EMAIL = "teamvcorp@thevacorp.com";
 
+// Where donors can mail a check (shown on /donate). Kept here so the address
+// lives in exactly one place. PAYABLE_TO must match the name on the bank
+// account checks are deposited into, or the bank may refuse them.
+export const MAILING_ADDRESS = {
+  payableTo: "VA Corp",
+  street: "100 Village Cir Way #325",
+  city: "Durham",
+  region: "NC",
+  postalCode: "27713",
+} as const;
+
 // Sister programs in the VA Corp network. Surfaced as subOrganizations +
 // sameAs in structured data, and as dofollow cross-links in the footer for SEO.
 // This is the parent hub, so VA Corp itself is intentionally NOT listed here.
