@@ -56,6 +56,33 @@ const youthPrograms = [
     href: "https://spiritofsanta.com",
     program: "Spirit of Santa",
   },
+  {
+    // Added 2026-12-16. Edynsgate is a housing program (also in "What We Do"),
+    // so this card is about its Effort Exchange — earning stability through
+    // work — NOT a youth program it doesn't run. Copy paraphrases edynsgate's
+    // own home page; don't overclaim. Amber = this section's eyebrow color,
+    // unused by any other card since The Good Deed was removed.
+    tag: "Earned Opportunity",
+    title: "Work That Builds a Future",
+    body: "Through Edynsgate's Effort Exchange, 35 hours of work a week fully covers rent and utilities — and renters elsewhere can get help with rent and saving for a car. Responsibility, rewarded with stability.",
+    accent: "from-amber-500/20 to-amber-500/0",
+    dot: "bg-amber-400",
+    href: "https://www.edynsgate.com",
+    program: "Edynsgate",
+  },
+  {
+    // Added 2026-12-16. RallyUp is the Debt Relief pillar (also in "What We
+    // Do"); here the angle is the habit it builds. Paraphrases rallyup.us
+    // (round-ups toward debt) — no youth/health claims. Violet matches its
+    // "What We Do" card.
+    tag: "Financial Habits",
+    title: "Every Purchase, a Step Forward",
+    body: "RallyUp rounds up everyday card purchases and puts the spare change toward paying down debt — turning small, steady choices into habits that build real financial freedom.",
+    accent: "from-violet-500/20 to-violet-500/0",
+    dot: "bg-violet-400",
+    href: "https://rallyup.us",
+    program: "RallyUp",
+  },
 ];
 
 const principles = [
@@ -214,6 +241,8 @@ export default function Home() {
             character, service, and community engagement long before adulthood.
           </p>
         </div>
+        {/* Four programs → a 2×2 grid on tablet/desktop (four across would
+            squeeze the card text); stacks to one column on mobile. */}
         <div className="grid gap-6 md:grid-cols-2">
           {youthPrograms.map((it) => (
             <a
